@@ -1,5 +1,7 @@
 #include <iostream>
+#include <memory>
 #include <Eigen/Dense>
+#include "person.h"
 
 consteval int get_value(){
     return 3;
@@ -7,6 +9,7 @@ consteval int get_value(){
 
 using Eigen::MatrixXd;
 using Eigen::VectorXd;
+using namespace std;
 
 int main(){
     constexpr int value = get_value();
@@ -17,5 +20,13 @@ int main(){
     VectorXd v(3);
     v << 1, 2, 3;
     std::cout << "m * v =" << std::endl << m * v << std::endl;
+    int num = 42; // Name has to fit on slides
+    int& ref = num;
+    const int& kRef = num;
+    ref = 0;
+    cout << ref << " " << num << " " << kRef << endl;
+    num = 42;
+    cout << ref << " " << num << " " << kRef << endl;
+    shared_ptr<Person> person_a = std::make_shared<Person>("Alison", 10, "abc");
     return 0;
 }
