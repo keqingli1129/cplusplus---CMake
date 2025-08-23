@@ -1,6 +1,8 @@
 #include <iostream>
 #include <memory>
 #include <Eigen/Dense>
+#include <opencv2/opencv.hpp>
+#include <iostream>
 #include "person.h"
 
 consteval int get_value(){
@@ -28,5 +30,6 @@ int main(){
     num = 42;
     cout << ref << " " << num << " " << kRef << endl;
     shared_ptr<Person> person_a = std::make_shared<Person>("Alison", 10, "abc");
+    cout << "OpenCV version: " << CV_VERSION << std::endl;
     return 0;
 }

@@ -5,7 +5,8 @@
             "includePath": [
                 "${workspaceFolder}/**",
                  "/usr/include/eigen3",
-                 "../cpluspluslib"
+                 "../cpluspluslib",
+                 "/usr/include/opencv4"
             ],
             "defines": [],
             "compilerPath": "/usr/bin/gcc",
